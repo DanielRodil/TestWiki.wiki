@@ -26,3 +26,10 @@ git commit -m "message"
 ```
 Un comando muy utilizado es:``npm install``. Lo usaremos a menudo.
 
+
+#### Tablas
+
+|Día|Examen|
+|:---|---:|
+|Lunes|ECMA|
+|Martes|Redes|
