@@ -15,3 +15,14 @@ Lista de tareas:
 - [X] Estudiar 
 - [X] Realizar los ejercicios 
 - [ ] Aprobar la asignatura
+
+
+#### Comandos
+Si tenemos que realizar documentación sobre comandos:
+```
+git init
+git add .
+git commit -m "message"
+```
+Un comando muy utilizado es:``npm install``. Lo usaremos a menudo.
+
