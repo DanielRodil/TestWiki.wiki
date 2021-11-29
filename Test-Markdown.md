@@ -46,4 +46,4 @@ Un comando muy utilizado es:``npm install``. Lo usaremos a menudo.
 |Cursiva|*Texto*|
 |Tachado|~~Texto~~|
 |CurNeg|**Texto _texto_ texto**|
-|NegCur|***Texto***|
+|NegCur|***Texto texto Texto***|
