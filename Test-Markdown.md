@@ -33,3 +33,6 @@ Un comando muy utilizado es:``npm install``. Lo usaremos a menudo.
 |:---|---:|
 |Lunes|ECMA|
 |Martes|Redes|
+|Miercoles|BBDD|
+|Jueves|Backend|
+|Viernes|Frontend|
