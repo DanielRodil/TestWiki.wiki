@@ -30,9 +30,20 @@ Un comando muy utilizado es:``npm install``. Lo usaremos a menudo.
 #### Tablas
 
 |Día|Examen|
-|:---|---:|
+|:---|:---:|
 |Lunes|ECMA|
 |Martes|Redes|
 |Miercoles|BBDD|
 |Jueves|Backend|
 |Viernes|Frontend|
+
+
+#### Formatos básicos
+
+|Estilo|Resultado|
+|:---|:---:|
+|Negrita|**Texto**|
+|Cursiva|*Texto*|
+|Tachado|~~Texto~~|
+|CurNeg|**Texto _texto_ texto**|
+|NegCur|***Texto***|
